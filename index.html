@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portafolio Profesional | Kevin Alexander Serna Londoño</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#ff8c00,#ffb347);
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:rgba(15,23,42,0.95);
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+.profile-img{
+    width:220px;
+    height:220px;
+    border-radius:50%;
+    object-fit:cover;
+    border:6px solid white;
+    margin-bottom:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.35);
+}
+
+header h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:1.2rem;
+    margin-bottom:20px;
+}
+
+.btn-pdf{
+    display:inline-block;
+    background:#ff8c00;
+    color:white;
+    padding:15px 25px;
+    border:none;
+    border-radius:10px;
+    text-decoration:none;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn-pdf:hover{
+    background:#e67300;
+    transform:translateY(-3px);
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+    padding:40px 0;
+}
+
+.section{
+    background:white;
+    margin-bottom:25px;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+}
+
+.section h2{
+    color:#ff8c00;
+    margin-bottom:20px;
+    border-bottom:3px solid #ff8c00;
+    display:inline-block;
+    padding-bottom:5px;
+}
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:15px;
+}
+
+.skill{
+    background:#fff3e0;
+    padding:12px;
+    border-radius:8px;
+    font-weight:500;
+}
+
+.timeline{
+    border-left:4px solid #ff8c00;
+    padding-left:20px;
+}
+
+.job{
+    margin-bottom:25px;
+}
+
+.job h3{
+    color:#0f172a;
+}
+
+.job span{
+    color:#666;
+    font-size:0.95rem;
+    font-weight:bold;
+}
+
+footer{
+    text-align:center;
+    background:#0f172a;
+    color:white;
+    padding:20px;
+    margin-top:20px;
+}
+
+@media(max-width:768px){
+
+    header h1{
+        font-size:2rem;
+    }
+
+    .profile-img{
+        width:170px;
+        height:170px;
+    }
+
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+    <img src="foto-kevin.png" alt="Kevin Alexander Serna Londoño" class="profile-img">
+
+    <h1>Kevin Alexander Serna Londoño</h1>
+
+    <p>
+        Tecnólogo en Gestión Administrativa |
+        Estudiante de Administración Tecnológica
+    </p>
+
+    <button onclick="descargarPDF()" class="btn-pdf">
+        📄 Descargar Portafolio PDF
+    </button>
+
+</header>
+
+<div class="container">
+
+    <section class="section">
+        <h2>Sobre Mí</h2>
+
+        <p>
+            Persona con la habilidad para dar apoyo organizacional en la planeación,
+            organización, dirección y control de actividades de acuerdo con la misión
+            y objetivos de la organización.
+        </p>
+
+        <br>
+
+        <p>
+            Con participación activa en la solución de problemas en el área administrativa
+            y en la coordinación de actividades interdisciplinarias e interinstitucionales,
+            aportando compromiso, responsabilidad y trabajo en equipo.
+        </p>
+
+    </section>
+
+    <section class="section">
+
+        <h2>Formación Académica</h2>
+
+        <h3>Tecnólogo en Gestión Administrativa</h3>
+
+        <p>
+            Formación orientada a la gestión y apoyo de procesos administrativos empresariales.
+        </p>
+
+        <br>
+
+        <h3>Estudiante de Profesional en Administración Tecnológica</h3>
+
+        <p>
+            Formación enfocada en la integración de la administración, innovación y tecnología.
+        </p>
+
+    </section>
+
+    <section class="section">
+
+        <h2>Habilidades</h2>
+
+        <div class="skills">
+
+            <div class="skill">Capacidad de adaptación</div>
+            <div class="skill">Manejo de bases de datos</div>
+            <div class="skill">Gestión del tiempo</div>
+            <div class="skill">Resolución de problemas</div>
+            <div class="skill">Nivel alto en paquete Office</div>
+            <div class="skill">Trabajo en equipo</div>
+            <div class="skill">Comunicación efectiva</div>
+            <div class="skill">Organización administrativa</div>
+
+        </div>
+
+    </section>
+
+    <section class="section">
+
+        <h2>Experiencia Laboral</h2>
+
+        <div class="timeline">
+
+            <div class="job">
+
+                <h3>Practicante de Servicios Administrativos</h3>
+
+                <span>ESTUDIO DE MODA | Agosto 2024 - Febrero 2025</span>
+
+                <p>
+                    Apoyo en procesos administrativos, organización documental,
+                    gestión de información y soporte operativo.
+                </p>
+
+            </div>
+
+            <div class="job">
+
+                <h3>Auxiliar de Facturación Electrónica Nacional e Internacional</h3>
+
+                <span>ULTRAGROUP | Mayo 2025 - Actualmente</span>
+
+                <p>
+                    Gestión de facturación electrónica nacional e internacional,
+                    validación documental y apoyo administrativo.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="section">
+
+        <h2>Objetivo Profesional</h2>
+
+        <p>
+            Continuar fortaleciendo mis conocimientos en administración y tecnología,
+            contribuyendo al crecimiento de las organizaciones mediante una gestión eficiente,
+            innovación constante y compromiso con los resultados.
+        </p>
+
+    </section>
+
+</div>
+
+<footer>
+    <p>© 2025 Kevin Alexander Serna Londoño | Portafolio Profesional</p>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+<script>
+function descargarPDF() {
+
+    const elemento = document.body;
+
+    html2pdf()
+    .from(elemento)
+    .set({
+        margin:0.5,
+        filename:'Portafolio-Kevin-Alexander-Serna-Londono.pdf',
+        image:{type:'jpeg',quality:1},
+        html2canvas:{scale:2},
+        jsPDF:{
+            unit:'in',
+            format:'letter',
+            orientation:'portrait'
+        }
+    })
+    .save();
+}
+</script>
+
+</body>
+</html>
